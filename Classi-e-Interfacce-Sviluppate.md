@@ -20,8 +20,8 @@ Il progetto è strutturato nel package principale it.unicam.cs.mpgc.rpg125904, l
  - GameLoader: legge partita.json dal disco e ricrea l'oggetto GameSaveData tramite Gson.
 
 4.Package presentation (interfaccia grafica JavaFX)
- - GameWindow: gestisce la finestra principale, il menu iniziale con il nome del giocatore e apre la schermata di gioco.
- - GameScreen: costruisce e aggiorna la schermata di esplorazione (titolo stanza, pulsante Salva, immagine centrale, i 10 slot dell'inventario, messaggi e frecce).
+ - GameWindow: gestisce la finestra principale, la pagina iniziale con il nome del giocatore e apre la schermata di gioco.
+ - GameScreen: costruisce e aggiorna la schermata di esplorazione (titolo stanza, pulsante Menu (che apre un riquadro centrale per salvare la partita, tornare alla schermata iniziale o riprendere), immagine centrale, i 10 slot dell'inventario, messaggi e frecce).
  - HotspotManager: crea i punti luminosi cliccabili sopra la stanza e li riposiziona se si ridimensiona la finestra.
  - HotspotRoomBuilder: elenca quali punti cliccabili (oggetti, dettagli, enigmi e altare finale) compaiono in ciascuna delle 5 stanze.
  - InspectionManager: gestisce il riquadro centrale che si apre quando clicchi su un punto della stanza o su un oggetto nello zaino.
