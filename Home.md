@@ -5,7 +5,7 @@ Dungeon Adventure è un gioco di ruolo ed esplorazione point-and-click ambientat
 
 Funzionalità implementate:
 
- -Menu iniziale e personalizzazione del nome:Permette di inserire il nome del proprio avventuriero (utilizzando "Esploratore" come valore predefinito se il campo viene lasciato vuoto), avviare una nuova partita, caricare una partita salvata (partita.json) o chiudere l'applicazione.
+ -Pagina iniziale e personalizzazione del nome:Permette di inserire il nome del proprio avventuriero (utilizzando "Esploratore" come valore predefinito se il campo viene lasciato vuoto), avviare una nuova partita, caricare una partita salvata (partita.json) o chiudere l'applicazione.
 
  -Esplorazione di 5 stanze interattive: Navigazione sequenziale tra cinque sale del tempio (Ingresso del tempio, Sala delle iscrizioni, Camera degli enigmi, Camera segreta blu, Corridoio del santuario) con possibilità di tornare indietro nelle stanze già visitate.
 
