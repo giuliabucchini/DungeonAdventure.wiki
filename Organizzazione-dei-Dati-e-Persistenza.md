@@ -6,7 +6,7 @@ Come sono organizzati i dati:
 
  - Player: gestisce il proprio zaino (Inventory), dove vengono spostati gli oggetti man mano che vengono raccolti.
 
-Salvataggio e caricamento su file (`partita.json`):
+Salvataggio e caricamento su file (partita.json):
 Per salvare i progressi su disco viene usata la libreria Gson, che trasforma i dati del gioco in formato JSON nel file partita.json. Invece di salvare direttamente le classi del domain il programma usa una classe di appoggio chiamata GameSaveData:
 
  - Salvataggio (GameManager -> GameSaver): raccoglie solo le informazioni essenziali della partita (nome del giocatore, numero della stanza attuale, nomi degli oggetti nello zaino, quali enigmi sono già stati risolti e se il finale è stato completato) e le scrive nel file partita.json.
