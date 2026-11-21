@@ -8,8 +8,8 @@ Il progetto è strutturato nel package principale it.unicam.cs.mpgc.rpg125904, l
  - Item: rappresenta un oggetto del tempio con nome, descrizione.
  - Inventory: gestisce l'elenco degli oggetti raccolti nello zaino.
  - RoomChallenge (interfaccia): definisce una generica prova collegata a una stanza (titolo, descrizione, se è stata risolta e se blocca il passaggio).
- - Puzzle: implementa `RoomChallenge`; è un indovinello testuale che blocca il passaggio finché non si scrive la risposta giusta e si ha l'oggetto richiesto.
- - SkillChallenge: implementa `RoomChallenge`; è una prova alternativa basata sulle abilità del personaggio o sull'uso di un oggetto, pensata per future aggiunte RPG.
+ - Puzzle: implementa RoomChallenge; è un indovinello testuale che blocca il passaggio finché non si scrive la risposta giusta e si ha l'oggetto richiesto.
+ - SkillChallenge: implementa RoomChallenge; è una prova alternativa basata sulle abilità del personaggio o sull'uso di un oggetto, pensata per future aggiunte RPG.
 
 2. Package application (la logica del gioco)
  - GameManager: coordina tutto ciò che succede nella partita (crea le 5 stanze, gestisce raccolta oggetti, enigmi, cambi stanza, finale, grado da archeologo e dati per il salvataggio).
