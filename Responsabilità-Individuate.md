@@ -1,5 +1,5 @@
 
-Per tenere il codice ordinato e facile da gestire, ho diviso il progetto in cinque compiti principali, distribuiti nei quattro package del programma (`domain`, `application`, `persistence` e `presentation`):
+Per tenere il codice ordinato e facile da gestire, ho diviso il progetto in cinque compiti principali, distribuiti nei quattro package del programma (domain, application, persistence e presentation):
 
 1. Dati e regole del gioco (domain):
    Rappresentare gli elementi base dell'avventura (partita, giocatore, inventario, stanze, oggetti ed enigmi) e le regole principali (come verificare se la risposta a un indovinello è corretta o tenere traccia delle sfide già risolte), senza mescolare nulla con la grafica o con i file di salvataggio.
